@@ -154,7 +154,7 @@ export function Footer() {
               <div className="mt-7 issue-rule pt-5">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-[#7EACB5]">Reading paths</p>
                 <div className="mt-4 flex flex-wrap gap-3">
-                  <Link href="/articles" className="rounded-full bg-[#BF4646] px-4 py-2 text-sm font-semibold text-[#FFF4EA] hover:bg-[#ab3e3e]">Open archive</Link>
+                  <Link href="/article" className="rounded-full bg-[#BF4646] px-4 py-2 text-sm font-semibold text-[#FFF4EA] hover:bg-[#ab3e3e]">Open archive</Link>
                   <Link href="/search" className="rounded-full border border-[#EDDCC6] px-4 py-2 text-sm font-semibold text-[#7EACB5] hover:bg-[#FFF4EA]">Search archive</Link>
                   <Link href="/contact" className="rounded-full border border-[#EDDCC6] px-4 py-2 text-sm font-semibold text-[#7EACB5] hover:bg-[#FFF4EA]">Contact the desk</Link>
                 </div>

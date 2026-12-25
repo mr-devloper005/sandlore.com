@@ -50,7 +50,7 @@ export default function AboutPage() {
       actions={
         <>
           <Button variant="outline" asChild className="rounded-full">
-            <Link href="/articles">Read the Archive</Link>
+            <Link href="/article">Read the Archive</Link>
           </Button>
           <Button asChild className="rounded-full bg-[#BF4646] text-[#FFF4EA] hover:bg-[#aa3c3c]">
             <Link href="/contact">Contact the Desk</Link>

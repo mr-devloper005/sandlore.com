@@ -14,7 +14,7 @@ export const siteContent = {
       'Read carefully framed stories, interviews, and image-led features arranged with the pace of a print publication rather than a feed.',
     primaryCta: {
       label: 'Open the issue',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'Search the archive',
@@ -53,7 +53,7 @@ export const siteContent = {
     ],
     primaryLink: {
       label: 'Browse the archive',
-      href: '/articles',
+      href: '/article',
     },
     secondaryLink: {
       label: 'Search the site',
@@ -67,7 +67,7 @@ export const siteContent = {
       'The archive stays fully connected under the hood, but the front-end experience is tuned for reading comfort, editorial rhythm, and deliberate discovery.',
     primaryCta: {
       label: 'Read Articles',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'Search Archive',
@@ -121,7 +121,7 @@ export const taskIntroCopy: Record<
       'Use it when you want quicker scanning, stronger metadata, and clearer links back into the publication.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'View profiles', href: '/profile' },
     ],
@@ -148,7 +148,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Business listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
     ],
   },
@@ -160,7 +160,7 @@ export const taskIntroCopy: Record<
       'Browse the latest visual pieces, then continue into related stories or supporting pages when you want more context.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'Open classifieds', href: '/classifieds' },
     ],
@@ -174,7 +174,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Open listings', href: '/listings' },
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Browse images', href: '/images' },
     ],
   },
@@ -186,7 +186,7 @@ export const taskIntroCopy: Record<
       'Use it to follow trails, revisit sources, and move back into essays or documents when you need deeper context.',
     ],
     links: [
-      { label: 'Browse articles', href: '/articles' },
+      { label: 'Browse articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'Open PDFs', href: '/pdf' },
     ],
@@ -199,7 +199,7 @@ export const taskIntroCopy: Record<
       'Browse by category to find useful files quickly, then continue into articles or search when you want wider context.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'Explore profiles', href: '/profile' },
     ],
@@ -212,7 +212,7 @@ export const taskIntroCopy: Record<
       'Use them when you want a more immediate layer beneath the longer-form archive.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'View PDFs', href: '/pdf' },
     ],
@@ -225,7 +225,7 @@ export const taskIntroCopy: Record<
       'Use it as a supporting layer beneath stories, then return to the main archive for deeper reading.',
     ],
     links: [
-      { label: 'Explore articles', href: '/articles' },
+      { label: 'Explore articles', href: '/article' },
       { label: 'Search archive', href: '/search' },
       { label: 'See classifieds', href: '/classifieds' },
     ],
@@ -238,7 +238,7 @@ export const taskIntroCopy: Record<
       'Use them to connect people, places, and stories without falling back to generic corporate profile layouts.',
     ],
     links: [
-      { label: 'Read articles', href: '/articles' },
+      { label: 'Read articles', href: '/article' },
       { label: 'Business listings', href: '/listings' },
       { label: 'PDF library', href: '/pdf' },
     ],
