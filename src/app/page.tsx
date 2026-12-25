@@ -1,3 +1,4 @@
+import { LatestArticlesSection } from '@/components/seo/crawl-links'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Bookmark, Building2, Compass, FileText, Globe2, Image as ImageIcon, LayoutGrid, MapPin, ShieldCheck, Tag, User } from 'lucide-react'
@@ -291,7 +292,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
 
         <div className="grid gap-8 pt-8 lg:grid-cols-[1.08fr_0.92fr] lg:items-start">
           {lead ? (
-            <Link href={`/articles/${lead.slug}`} className={`group overflow-hidden rounded-[2.6rem] ${tone.panel}`}>
+            <Link href={`/article/${lead.slug}`} className={`group overflow-hidden rounded-[2.6rem] ${tone.panel}`}>
               <div className="grid lg:grid-cols-[0.94fr_1.06fr]">
                 <div className="relative min-h-[420px] overflow-hidden">
                   <ContentImage src={getPostImage(lead)} alt={lead.title} fill className="object-cover transition-transform duration-700 group-hover:scale-[1.03]" />
@@ -351,7 +352,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
               </div>
               <div className="mt-5 space-y-5">
                 {side.map((post, index) => (
-                  <Link key={post.id} href={`/articles/${post.slug}`} className="block border-b border-black/10 pb-5 last:border-b-0 last:pb-0">
+                  <Link key={post.id} href={`/article/${post.slug}`} className="block border-b border-black/10 pb-5 last:border-b-0 last:pb-0">
                     <p className={`text-[11px] font-semibold uppercase tracking-[0.26em] ${tone.muted}`}>Feature {String(index + 2).padStart(2, '0')}</p>
                     <h3 className="mt-2 text-2xl font-semibold leading-tight">{post.title}</h3>
                     <p className={`mt-2 text-sm leading-7 ${tone.muted}`}>{post.summary || 'A supporting story with quieter pacing and clearer reading hierarchy.'}</p>
@@ -388,7 +389,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
 
           <div className="grid gap-6 md:grid-cols-3">
             {archive.map((post, index) => (
-              <Link key={post.id} href={`/articles/${post.slug}`} className={`group overflow-hidden rounded-[2rem] ${index === 0 ? `${tone.panel} md:col-span-2` : tone.soft}`}>
+              <Link key={post.id} href={`/article/${post.slug}`} className={`group overflow-hidden rounded-[2rem] ${index === 0 ? `${tone.panel} md:col-span-2` : tone.soft}`}>
                 <div className="relative h-56 overflow-hidden md:h-64">
                   <ContentImage src={getPostImage(post)} alt={post.title} fill className="object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
                 </div>
@@ -416,7 +417,7 @@ function EditorialHome({ primaryTask, articlePosts, supportTasks }: { primaryTas
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
           {(closing.length ? closing : articlePosts.slice(0, 3)).map((post) => (
-            <TaskPostCard key={post.id} post={post} href={`/articles/${post.slug}`} taskKey="article" />
+            <TaskPostCard key={post.id} post={post} href={`/article/${post.slug}`} taskKey="article" />
           ))}
         </div>
 
@@ -635,6 +636,7 @@ export default async function HomePage() {
       {productKind === 'curation' ? (
         <CurationHome primaryTask={primaryTask} bookmarkPosts={bookmarkPosts} profilePosts={profilePosts} articlePosts={articlePosts} />
       ) : null}
+      <LatestArticlesSection />
       <Footer />
     </div>
   )
